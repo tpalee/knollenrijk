@@ -1,0 +1,19 @@
+@mixin stripes($color: $blacktransp) {
+     &:before{
+        content:'';
+        position: absolute;
+        width:100%;
+        height: 100%;
+        left:0;
+        top:0;
+
+    background: repeating-linear-gradient(
+    to right,
+    $color,        /* Kleur van het blok */
+    $color 2.5%,   /* Breedte van het blok */
+    transparent 2.5%, 
+    transparent 5%  /* Breedte van de witruimte ertussen (totaal 5% per stap) */
+        );
+}
+}
+

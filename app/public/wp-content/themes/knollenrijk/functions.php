@@ -156,3 +156,24 @@ if ( ! function_exists( 'twentytwentyfive_format_binding' ) ) :
 		}
 	}
 endif;
+
+function enqueue_bootstrap_styles() {
+    wp_enqueue_style( 'bootstrap', 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css' );
+}
+add_action( 'wp_enqueue_scripts', 'enqueue_bootstrap_styles' );
+
+function enqueue_bootstrap_scripts() {
+    wp_enqueue_script( 'bootstrap', 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js', array( 'jquery' ), '5.3.3', true );
+}
+add_action( 'wp_enqueue_scripts', 'enqueue_bootstrap_scripts' );
+
+function my_custom_scripts() {
+    wp_enqueue_script(
+        'mijn-script-handle', 
+        get_stylesheet_directory_uri() . '/js/custom-script.js', 
+        array('jquery'), // Afhankelijkheden (bijv. als je jQuery gebruikt)
+        '1.0', 
+        true // 'true' zet het script in de footer (beter voor snelheid)
+    );
+}
+add_action('wp_enqueue_scripts', 'my_custom_scripts');

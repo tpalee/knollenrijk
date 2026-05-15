@@ -1,6 +1,82 @@
-h1 {
-  color: red;
-  font-size: 90px;
+@import url("https://fonts.googleapis.com/css2?family=Grandstander:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+:root :where(.is-layout-constrained) > * {
+  margin-block-start: 0;
+}
+
+body header .mainmenu {
+  background-color: #007DDD;
+}
+body header .mainmenu .wp-block-page-list li a {
+  font-family: "Grandstander", cursive;
+  font-size: 24px;
+  font-weight: 800;
+  color: #17007E;
+}
+body header .mainmenu .wp-block-page-list li a[aria-current=page] {
+  color: #E7E4DF;
+}
+body header .imagecontainer {
+  background: linear-gradient(180deg, rgb(0, 139, 208) 0%, rgb(0, 107, 238) 100%);
+}
+body header .imagecontainer .container {
+  display: flex;
+  justify-content: space-between;
+}
+body header .imagecontainer .container img {
+  height: 100px;
+  object-fit: contain;
+}
+body main {
+  margin-top: 0 !important;
+}
+body main > .wp-block-group {
+  padding-top: 0 !important;
+}
+body .section-yellow {
+  position: relative;
+  background-color: #F0B317;
+}
+body .confetti::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background-image: url("./assets/images/Confetti.svg");
+  background-size: contain;
+  background-position: top center;
+  background-repeat: no-repeat;
+}
+body .section-stripes {
+  position: relative;
+  background: linear-gradient(180deg, rgb(65, 166, 42) 0%, rgb(42, 139, 63) 100%);
+}
+body .section-stripes:before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: repeating-linear-gradient(to right, rgba(0, 0, 0, 0.0196078431), rgba(0, 0, 0, 0.0196078431) 2.5%, transparent 2.5%, transparent 5%);
+}
+
+.wp-block-button a {
+  font-family: "Grandstander", cursive;
+  font-weight: 600;
+  font-size: 24px;
+  border-radius: 8px;
+  padding: 8px 16px;
+}
+
+body h1, body h2, body h3, body h4 {
+  font-family: "Grandstander", cursive;
+  font-weight: 800;
+}
+body body {
+  font-family: "Open Sans", sans-serif;
 }
 
 /*# sourceMappingURL=style.css.map */
