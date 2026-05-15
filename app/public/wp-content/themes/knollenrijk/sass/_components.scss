@@ -1,7 +1,27 @@
-.wp-block-button a{
-    font-family: $font-heading;
-    font-weight: 600;
+
+
+@mixin buttonStyles($bgColor:$yellow-gradient, $textColor:$darkpurple, $textshadowColor:$yellow-light, $shadow:0px 4px 4px 0px rgba(0,0,0,0.25)) {
+  font-family: $font-heading;
+  background:$bgColor;
+  color:$textColor;
+box-shadow: $shadow;
+    font-weight: 800;
     font-size:24px;
     border-radius:8px;
     padding:8px 16px;
+    text-shadow: 1px 1px $textshadowColor, -1px -1px $textshadowColor, 1px -1px $textshadowColor, -1px 1px $textshadowColor;
+    transition: transform 0.2s ease-in-out;
+
+    &:hover {
+  transform: scale(1.05); /* Grows by 5% */
+}
+
+/* 3. Scale down on click (active) */
+&:active {
+  transform: scale(0.98); /* Shrinks slightly below original size */
+}
+}
+
+.wp-block-button a{
+ @include buttonStyles();
 }

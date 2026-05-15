@@ -9,11 +9,44 @@
 
     background: repeating-linear-gradient(
     to right,
-    $color,        /* Kleur van het blok */
-    $color 2.5%,   /* Breedte van het blok */
+    $color,
+    $color 2.5%,   
     transparent 2.5%, 
-    transparent 5%  /* Breedte van de witruimte ertussen (totaal 5% per stap) */
+    transparent 5%  
         );
 }
 }
+
+
+
+
+@mixin buttonStyles($bgColor:$yellow-gradient, $textColor:$darkpurple, $textshadowColor:$yellow-light, $shadow:0px 4px 4px 0px rgba(0,0,0,0.25)) {
+  font-family: $font-heading;
+  background:$bgColor;
+  color:$textColor;
+box-shadow: $shadow;
+    font-weight: 800;
+    font-size:24px;
+    border-radius:8px;
+    padding:8px 16px;
+    text-shadow: 1px 1px $textshadowColor, -1px -1px $textshadowColor, 1px -1px $textshadowColor, -1px 1px $textshadowColor;
+    transition: transform 0.2s ease-in-out;
+
+    &:hover {
+  transform: scale(1.05); 
+}
+
+
+&:active {
+  transform: scale(0.98); 
+}
+}
+
+@mixin outline($textshadowColor:$yellow-light) {
+   text-shadow: 1px 1px $textshadowColor, -1px -1px $textshadowColor, 1px -1px $textshadowColor, -1px 1px $textshadowColor,
+    2px 2px $textshadowColor, -2px -2px $textshadowColor, 2px -2px $textshadowColor, -2px 2px $textshadowColor,
+ 3px 3px $textshadowColor, -3px -3px $textshadowColor, 3px -3px $textshadowColor, -3px 3px $textshadowColor;
+}
+
+
 

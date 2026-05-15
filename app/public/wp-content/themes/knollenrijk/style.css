@@ -32,9 +32,70 @@ body main {
 body main > .wp-block-group {
   padding-top: 0 !important;
 }
+body .wp-block-button a {
+  font-family: "Grandstander", cursive;
+  background: linear-gradient(180deg, rgb(255, 237, 0) 0%, rgb(240, 179, 23) 100%);
+  color: #4B007D;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  font-weight: 800;
+  font-size: 24px;
+  border-radius: 8px;
+  padding: 8px 16px;
+  text-shadow: 1px 1px #FFEC00, -1px -1px #FFEC00, 1px -1px #FFEC00, -1px 1px #FFEC00;
+  transition: transform 0.2s ease-in-out;
+}
+body .wp-block-button a:hover {
+  transform: scale(1.05);
+}
+body .wp-block-button a:active {
+  transform: scale(0.98);
+}
 body .section-yellow {
   position: relative;
   background-color: #F0B317;
+}
+body .section-yellow .wp-block-button a {
+  font-family: "Grandstander", cursive;
+  background: linear-gradient(180deg, rgb(255, 237, 0) 0%, rgb(240, 179, 23) 100%);
+  color: #4B007D;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  font-weight: 800;
+  font-size: 24px;
+  border-radius: 8px;
+  padding: 8px 16px;
+  text-shadow: 1px 1px #FFEC00, -1px -1px #FFEC00, 1px -1px #FFEC00, -1px 1px #FFEC00;
+  transition: transform 0.2s ease-in-out;
+}
+body .section-yellow .wp-block-button a:hover {
+  transform: scale(1.05);
+}
+body .section-yellow .wp-block-button a:active {
+  transform: scale(0.98);
+}
+body .section-green h2 {
+  text-shadow: 1px 1px #4B007D, -1px -1px #4B007D, 1px -1px #4B007D, -1px 1px #4B007D, 2px 2px #4B007D, -2px -2px #4B007D, 2px -2px #4B007D, -2px 2px #4B007D, 3px 3px #4B007D, -3px -3px #4B007D, 3px -3px #4B007D, -3px 3px #4B007D;
+  color: #F0B317;
+}
+body .section-green {
+  background: linear-gradient(180deg, rgb(65, 166, 42) 0%, rgb(42, 139, 63) 100%);
+}
+body .section-green .wp-block-button a {
+  font-family: "Grandstander", cursive;
+  background: linear-gradient(180deg, rgb(105, 0, 153) 0%, rgb(75, 0, 125) 100%);
+  color: #F0B317;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  font-weight: 800;
+  font-size: 24px;
+  border-radius: 8px;
+  padding: 8px 16px;
+  text-shadow: 1px 1px #4B007D, -1px -1px #4B007D, 1px -1px #4B007D, -1px 1px #4B007D;
+  transition: transform 0.2s ease-in-out;
+}
+body .section-green .wp-block-button a:hover {
+  transform: scale(1.05);
+}
+body .section-green .wp-block-button a:active {
+  transform: scale(0.98);
 }
 body .confetti::before {
   content: "";
@@ -49,11 +110,10 @@ body .confetti::before {
   background-position: top center;
   background-repeat: no-repeat;
 }
-body .section-stripes {
+body .stripes {
   position: relative;
-  background: linear-gradient(180deg, rgb(65, 166, 42) 0%, rgb(42, 139, 63) 100%);
 }
-body .section-stripes:before {
+body .stripes:before {
   content: "";
   position: absolute;
   width: 100%;
@@ -65,10 +125,24 @@ body .section-stripes:before {
 
 .wp-block-button a {
   font-family: "Grandstander", cursive;
-  font-weight: 600;
+  background: linear-gradient(180deg, rgb(255, 237, 0) 0%, rgb(240, 179, 23) 100%);
+  color: #4B007D;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+  font-weight: 800;
   font-size: 24px;
   border-radius: 8px;
   padding: 8px 16px;
+  text-shadow: 1px 1px #FFEC00, -1px -1px #FFEC00, 1px -1px #FFEC00, -1px 1px #FFEC00;
+  transition: transform 0.2s ease-in-out;
+}
+.wp-block-button a:hover {
+  transform: scale(1.05); /* Grows by 5% */
+}
+.wp-block-button a {
+  /* 3. Scale down on click (active) */
+}
+.wp-block-button a:active {
+  transform: scale(0.98); /* Shrinks slightly below original size */
 }
 
 body h1, body h2, body h3, body h4 {

@@ -50,11 +50,29 @@ main{
     }
 }
 
-
+.wp-block-button a{
+ @include buttonStyles();
+}
 
 .section-yellow{
     position: relative;
     background-color: $yellow;
+
+    .wp-block-button a{
+ @include buttonStyles();
+}
+}
+
+.section-green{
+
+    h2{
+        @include outline($darkpurple);
+        color:$yellow;
+    }
+background: $green-gradient;
+.wp-block-button a{
+ @include buttonStyles($purple-gradient, $yellow, $darkpurple);
+}
 }
 
 .confetti{
@@ -73,9 +91,13 @@ main{
     }
 }
 
-.section-stripes{
+.stripes{
     position:relative;
-    background: $green-gradient;
+    
 @include stripes();
 }
+
+
+
+
 }
